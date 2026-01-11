@@ -1,0 +1,62 @@
+# R相关
+*.RData
+*.Rhistory
+*.Rapp.history
+.Rproj.user/
+.Ruserdata
+*.Rproj
+
+# 结果文件
+results/
+reports/
+tables/
+logs/
+*.rds
+*.pdf
+*.html
+
+# 数据文件（避免上传大文件或敏感数据）
+data/
+*.csv
+*.xlsx
+*.xls
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store
+*.swp
+*~
+
+# R包构建
+*.tar.gz
+*.zip
+
+# C++编译文件
+*.o
+*.so
+*.dylib
+
+# 测试输出
+test_output/
+
+# 缓存
+.cache/
+.Rcache/
+
+# 环境变量
+.env
+.Renviron
+
+# IDE文件
+.idea/
+.vscode/
+*.sublime-*
+
+# 论文PDF（如果太大）
+# *.pdf
+
+# 大型二进制文件
+*.dll
+*.exe
+

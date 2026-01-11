@@ -1,0 +1,45 @@
+由于权限限制，请在终端中手动执行以下命令：
+
+===========================================
+方式一：直接复制粘贴执行
+===========================================
+
+cd /Users/Hongyu/Desktop/LQ/hedge_ratio/ando2024_complete
+echo "# code" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/LizQin/code.git
+git push -u origin main
+
+===========================================
+方式二：使用脚本
+===========================================
+
+cd /Users/Hongyu/Desktop/LQ/hedge_ratio/ando2024_complete
+bash push_to_github.sh
+
+===========================================
+注意事项
+===========================================
+
+1. 如果提示输入GitHub用户名和密码：
+   - 用户名：您的GitHub用户名（LizQin）
+   - 密码：使用Personal Access Token（不是GitHub密码）
+   - 创建Token：https://github.com/settings/tokens
+
+2. 如果git init失败（父目录是git仓库）：
+   可以尝试在当前目录创建一个独立的git仓库：
+   GIT_DIR=.git_local git init
+   # 然后使用 GIT_DIR=.git_local 前缀执行其他命令
+
+3. 如果远程仓库已存在：
+   git remote set-url origin https://github.com/LizQin/code.git
+
+4. 如果需要上传所有文件（不只是README.md）：
+   git add .
+   git commit -m "Initial commit: Complete Ando2024 replication code"
+
+===========================================
+
